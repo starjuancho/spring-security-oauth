@@ -21,8 +21,8 @@
 				<version>1.7.5</version>
 
 				<configuration>
-					<nodeVersion>v20.10.0</nodeVersion>
-					<npmVersion>10.2.5</npmVersion>
+					<nodeVersion>v22.18.0</nodeVersion>
+					<npmVersion>11.5.2</npmVersion>
 					<workingDirectory>src/main/resources</workingDirectory>
 				</configuration>
 
